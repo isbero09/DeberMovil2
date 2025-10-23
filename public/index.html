@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Formulario -> JSON (Express)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Enviar datos al JSON</h1>
+
+    <form id="miForm">
+      <label>
+        Nombre:<br/>
+        <input type="text" name="nombre" required />
+      </label><br/><br/>
+      <label>
+        Correo:<br/>
+        <input type="email" name="correo" required />
+      </label><br/><br/>
+      <label>
+        Mensaje:<br/>
+        <textarea name="mensaje" rows="3"></textarea>
+      </label><br/><br/>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <hr/>
+
+    <h2>Registros guardados</h2>
+    <div id="lista">
+      Cargando...
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

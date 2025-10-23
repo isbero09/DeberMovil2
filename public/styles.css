@@ -1,0 +1,29 @@
+body { 
+    font-family: system-ui, 
+    Arial; 
+    padding: 20px; 
+    background:rgb(188, 245, 135); 
+}
+
+main { 
+    max-width:700px; 
+    margin:0 auto; 
+    background:white; 
+    padding:20px; 
+    border-radius:8px; 
+    box-shadow:0 2px 8px rgba(0,0,0,.06); 
+}
+
+.card { 
+    border:1px solid #eee; 
+    padding:10px; 
+    margin-bottom:10px;
+    border-radius:6px; 
+    background:#fff; 
+}
+
+button { 
+    cursor:pointer; 
+    padding:6px 10px; 
+    border-radius:6px;
+}
